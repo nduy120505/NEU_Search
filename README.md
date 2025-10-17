@@ -161,3 +161,9 @@ Website tập trung vào các công nghệ học máy và ứng dụng AI trong 
 | **rag_query.py** | Truy vấn và sinh câu trả lời dựa trên cơ sở dữ liệu vector đã lưu. |
 
 Cả hai file kết hợp với nhau tạo thành **một ứng dụng RAG LLM hoàn chỉnh**, có thể tìm kiếm và trả lời câu hỏi thông minh dựa trên dữ liệu riêng của khoa CNTT.
+
+---
+
+## ✅ Running
+
+![Terminal khi run file **rag_vector_store.py**](https://drive.google.com/file/d/17rQK0-cWz4YRQybYuD-GWMKAXkcsYGvA/view?usp=sharing)
