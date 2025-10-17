@@ -3,7 +3,7 @@
 ## 🚀 Giới thiệu
 
 Dự án này triển khai một hệ thống **Search thông minh dựa trên mô hình RAG (Retrieval-Augmented Generation)**.  
-Mục tiêu là cho phép người dùng **đặt câu hỏi** và nhận được câu trả lời chính xác **dựa trên dữ liệu nội bộ** (ví dụ: nội dung từ website, file CSV, hoặc tài liệu công ty).
+Mục tiêu là cho phép người dùng **đặt câu hỏi** và nhận được câu trả lời chính xác **dựa trên dữ liệu nội bộ** của website khoa CNTT (https://fit.neu.edu.vn/) (ví dụ: nội dung từ website, file CSV, hoặc tài liệu của khoa).
 
 RAG hoạt động theo hai bước chính:
 1. **Retrieval (Tìm kiếm)** — lấy ra các đoạn văn bản liên quan nhất từ cơ sở dữ liệu vector (ChromaDB).
@@ -150,17 +150,6 @@ Website tập trung vào các công nghệ học máy và ứng dụng AI trong 
 ## 🔒 Lưu ý bảo mật
 
 - Không commit **API key** trực tiếp vào mã nguồn (hãy dùng biến môi trường).  
-  Ví dụ trong `.env`:
-  ```bash
-  OPENAI_API_KEY=your_key_here
-  ```
-  Và trong code:
-  ```python
-  import os
-  client = OpenAI(api_key=os.getenv("OPENAI_API_KEY"))
-  ```
-
-- Nếu triển khai trên server, cần hạn chế quyền truy cập thư mục `rag_db/`.
 
 ---
 
@@ -171,4 +160,4 @@ Website tập trung vào các công nghệ học máy và ứng dụng AI trong 
 | **rag_vector_store.py** | Tạo và cập nhật cơ sở dữ liệu vector từ dữ liệu văn bản. |
 | **rag_query.py** | Truy vấn và sinh câu trả lời dựa trên cơ sở dữ liệu vector đã lưu. |
 
-Cả hai file kết hợp với nhau tạo thành **một ứng dụng RAG LLM hoàn chỉnh**, có thể tìm kiếm và trả lời câu hỏi thông minh dựa trên dữ liệu riêng của bạn.
+Cả hai file kết hợp với nhau tạo thành **một ứng dụng RAG LLM hoàn chỉnh**, có thể tìm kiếm và trả lời câu hỏi thông minh dựa trên dữ liệu riêng của khoa CNTT.
