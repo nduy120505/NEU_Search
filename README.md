@@ -166,4 +166,7 @@ Cả hai file kết hợp với nhau tạo thành **một ứng dụng RAG LLM h
 
 ## ✅ Running
 
-![Terminal khi run file **rag_vector_store.py**](https://drive.google.com/file/d/17rQK0-cWz4YRQybYuD-GWMKAXkcsYGvA/view?usp=sharing)
+<p align="center">
+  <img src="https://drive.google.com/file/d/17rQK0-cWz4YRQybYuD-GWMKAXkcsYGvA/view?usp=drive_link" alt="App UI" width="400"/>
+</p>
+
