@@ -162,11 +162,4 @@ Website tập trung vào các công nghệ học máy và ứng dụng AI trong 
 
 Cả hai file kết hợp với nhau tạo thành **một ứng dụng RAG LLM hoàn chỉnh**, có thể tìm kiếm và trả lời câu hỏi thông minh dựa trên dữ liệu riêng của khoa CNTT.
 
----
-
-## ✅ Running
-
-<p align="center">
-  <img src="https://drive.google.com/file/d/17rQK0-cWz4YRQybYuD-GWMKAXkcsYGvA/view?usp=drive_link" alt="App UI" width="400"/>
-</p>
 
