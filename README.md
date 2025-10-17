@@ -164,14 +164,6 @@ Website tập trung vào các công nghệ học máy và ứng dụng AI trong 
 
 ---
 
-## 🧩 Hướng phát triển tiếp theo
-- Tích hợp giao diện web (Flask hoặc Streamlit) để hỏi – đáp trực quan.
-- Thêm cơ chế tự động crawl và cập nhật dữ liệu từ website.
-- Nâng cấp mô hình LLM lên `gpt-4-turbo` để có câu trả lời chi tiết hơn.
-- Tối ưu hóa chunking và metadata để tăng độ chính xác truy vấn.
-
----
-
 ## ✅ Tổng kết
 
 | File | Chức năng chính |
