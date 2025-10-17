@@ -1,4 +1,4 @@
-# 🧩 README — Ứng dụng Search sử dụng RAG LLM
+# 🧩 README — Ứng dụng Smart Search cho Website khoa CNTT (https://fit.neu.edu.vn) sử dụng RAG LLM
 
 ## 🚀 Giới thiệu
 
