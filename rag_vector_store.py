@@ -1,6 +1,7 @@
 import pandas as pd
 import chromadb
 from openai import OpenAI
+from dotenv import load_dotenv
 import time
 import json
 import os
@@ -9,7 +10,8 @@ import tiktoken
 # ===============================
 # 🔧 Setup
 # ===============================
-client = OpenAI(api_key='API_KEY')
+load_dotenv()
+client = OpenAI()
 chroma_client = chromadb.PersistentClient(path="rag_db")
 collection = chroma_client.get_or_create_collection("website_knowledge")
 

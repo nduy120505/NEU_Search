@@ -1,8 +1,10 @@
 import chromadb
 from openai import OpenAI
+from dotenv import load_dotenv
 from rag_vector_store import remember_conversation, get_conversation_context
 
-client = OpenAI(api_key='API_KEY')
+load_dotenv()
+client = OpenAI()
 chroma_client = chromadb.PersistentClient(path="rag_db")
 collection = chroma_client.get_or_create_collection("website_knowledge")
 
